@@ -1,0 +1,6 @@
+[hasura]
+  [hasura.settings]
+    unauthorizedRole = "public"
+
+[hasura.env]
+  HASURA_GRAPHQL_UNAUTHORIZED_ROLE = "public"
